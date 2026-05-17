@@ -1,0 +1,123 @@
+.page { min-height: 100vh; background: var(--bg); }
+
+.hero {
+  position: relative;
+  min-height: 60vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: flex-end;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10,9,7,0.97) 0%, rgba(10,9,7,0.5) 60%, transparent 100%);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  padding: 48px 64px;
+  max-width: 800px;
+}
+
+.badges { display: flex; gap: 8px; margin-bottom: 12px; }
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(32px, 5vw, 56px);
+  color: var(--text);
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+
+.meta {
+  display: flex;
+  gap: 24px;
+  font-size: 14px;
+  color: var(--text-muted);
+  flex-wrap: wrap;
+}
+
+.body {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.left, .right { display: flex; flex-direction: column; gap: 36px; }
+
+.section { }
+
+.secTitle {
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--accent);
+  margin-bottom: 16px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.desc { color: var(--text-muted); line-height: 1.8; }
+
+.ingredList { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+
+.ingredItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.bullet { color: var(--accent); font-size: 18px; line-height: 1; }
+
+.stepList { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+
+.step {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.stepNum {
+  flex-shrink: 0;
+  width: 28px; height: 28px;
+  background: var(--accent);
+  color: #0f0e0b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.step p { color: var(--text-muted); line-height: 1.6; font-size: 14px; }
+
+.nutrition {
+  display: flex;
+  gap: 14px;
+  padding: 16px;
+  background: rgba(39,174,96,0.08);
+  border: 1px solid rgba(39,174,96,0.2);
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .body { grid-template-columns: 1fr; }
+  .heroContent { padding: 32px 24px; }
+}

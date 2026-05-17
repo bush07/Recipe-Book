@@ -1,0 +1,105 @@
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.left {
+  flex: 1;
+  position: relative;
+  background: url('https://images.unsplash.com/photo-1466637574441-749b8f19452f?w=900') center/cover no-repeat;
+  display: flex;
+  align-items: flex-end;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(10,9,7,0.3), rgba(10,9,7,0.85));
+}
+
+.leftContent {
+  position: relative;
+  z-index: 1;
+  padding: 48px;
+}
+
+.logo {
+  font-family: var(--font-display);
+  font-size: 28px;
+  color: var(--accent);
+  margin-bottom: 20px;
+}
+
+.tagline {
+  font-family: var(--font-display);
+  font-size: 42px;
+  color: var(--text);
+  line-height: 1.2;
+}
+.tagline em { color: var(--accent); }
+
+.right {
+  width: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 48px;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+}
+
+.form { width: 100%; }
+
+.back {
+  display: inline-block;
+  color: var(--text-muted);
+  font-size: 13px;
+  margin-bottom: 36px;
+  transition: color 0.2s;
+}
+.back:hover { color: var(--accent); }
+
+.title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.sub { color: var(--text-muted); font-size: 14px; margin-bottom: 24px; }
+
+.demo {
+  background: rgba(201,168,76,0.08);
+  border: 1px solid rgba(201,168,76,0.2);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.demo strong { color: var(--accent); }
+.demo code { color: var(--text); background: rgba(255,255,255,0.05); padding: 2px 6px; border-radius: 4px; }
+
+.label {
+  display: block;
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.error {
+  background: rgba(192,57,43,0.15);
+  color: #e74c3c;
+  border: 1px solid rgba(192,57,43,0.3);
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+  .left { display: none; }
+  .right { width: 100%; }
+}

@@ -1,0 +1,113 @@
+.page { min-height: 100vh; background: var(--bg); }
+.content { max-width: 1100px; margin: 0 auto; padding: 32px 24px; }
+.header { margin-bottom: 28px; }
+.title { font-family: var(--font-display); font-size: 32px; }
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0;
+}
+
+.tab {
+  padding: 10px 20px;
+  background: none;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.tab:hover { color: var(--text); }
+.activeTab { color: var(--accent); border-bottom-color: var(--accent); }
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.statCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: border-color 0.2s;
+}
+
+.statIcon { font-size: 28px; }
+.statValue { font-size: 28px; font-weight: 700; color: var(--accent); font-family: var(--font-display); }
+.statLabel { font-size: 13px; color: var(--text-muted); margin-top: 2px; }
+
+.pendingAlert {
+  background: rgba(201,168,76,0.08);
+  border: 1px solid rgba(201,168,76,0.25);
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.recipeList { display: flex; flex-direction: column; gap: 10px; }
+
+.recipeRow {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  transition: border-color 0.2s;
+}
+.recipeRow:hover { border-color: var(--accent); }
+
+.recipeThumb {
+  width: 60px; height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.recipeInfo { flex: 1; }
+.recipeInfo strong { font-size: 15px; display: block; }
+
+.meta { font-size: 12px; color: var(--text-muted); margin-top: 3px; display: block; }
+
+.actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+
+.userAvatar {
+  width: 44px; height: 44px;
+  background: var(--accent);
+  color: #0f0e0b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.empty {
+  text-align: center;
+  padding: 60px;
+  color: var(--text-muted);
+  font-size: 16px;
+}
+
+@media (max-width: 1024px) { .statsGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .statsGrid { grid-template-columns: 1fr 1fr; }
+  .actions { flex-direction: column; }
+}
